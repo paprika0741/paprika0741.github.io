@@ -3,25 +3,31 @@ title = "Awards"
 description = "Honors and awards I have received."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "National Scholarship (Top 0.2%)"
+subtitle = "Ministry of Education of PRC"
 date = "2025"
-content = "Description of the award."
+#content = "Description of the award."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "Tencent Special Scholarship (Top 1%)"
+subtitle = "Tencent Technology"
 date = "2024"
-content = "Description of the award."
+#content = "Description of the award."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2023"
-content = "Description of the award."
+title = "First-Prize Graduate Scholarship"
+subtitle = "Sun Yat-sen University"
+date = "2023-2025"
+#content = "Description of the award."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
-date = "2022"
-content = "Description of the award."
+title = "Second-Prize Undergraduate Scholarship"
+subtitle = "Sun Yat-sen University"
+date = "2021-2022"
+#content = "Description of the award."
+
+[[items]]
+title = "First-Prize Undergraduate Scholarship"
+subtitle = "Sun Yat-sen University"
+date = "2020"
+#content = "Description of the award."

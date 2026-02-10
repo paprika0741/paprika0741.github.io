@@ -1,0 +1,9 @@
+type = "card"
+title = "Talks"
+#description = "Professional services and community involvement."
+
+[[items]]
+title = "Oral Report at ICPP'24"
+date = "Aug 14, 2024 3:30 PM — 4:00 PM"
+content = "International Conference on Parallel Processing"
+subtitle = "Strandgatan 4, 621 55 Visby, Sweden"

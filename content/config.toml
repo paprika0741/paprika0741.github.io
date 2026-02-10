@@ -1,33 +1,32 @@
 [site]
-title = "Jiale Liu"
-description = "PhD student at the University of Example."
+title = "Bei Ouyang「欧阳蓓」"
+description = "PhD student at the University of Texas at Austin."
 favicon = "/favicon.svg"
-last_updated = "November 18, 2025"
 
 [author]
-name = "Jiale Liu"
+name = "Bei Ouyang"
 title = "PhD Student"
-institution = "University of Example"
-avatar = "/bio.jpg"
+institution = "University of Texas at Austin"
+avatar = "/avatar.png"
 
 [social]
 # Contact information (leave blank or delete to hide)
 
-email = "john.doe@example.com"
-location = "City, Country"
-location_url = "https://maps.google.com"
+email = "ouyb9@mail2.sysu.edu.cn"
+location = "Austin, TX, USA"
+location_url = "https://www.google.com/maps/place/The+University+of+Texas+at+Austin/@30.2850284,-97.7335226,14z/data=!3m1!4b1!4m6!3m5!1s0x8644b59b2584cfb7:0x8131ee4f174a21de!8m2!3d30.2850284!4d-97.7335226!16zL20vMDd3MHY?entry=ttu&g_ep=EgoyMDI2MDIwNC4wIKXMDSoASAFQAw%3D%3D"
 location_details = [
-  "Room 123, Science Building,",
-  "University Avenue, City, Country"
+  "The University of Texas at Austin",
+  "2515 Speedway, Austin, TX 78712"
 ]
-google_scholar = "https://scholar.google.com"
-orcid = "https://orcid.org"
-github = "https://github.com"
-linkedin = "https://linkedin.com"
+google_scholar = "https://scholar.google.com/citations?user=d1N4p2sAAAAJ&hl"
+orcid = "https://orcid.org/0009-0001-4408-2832"
+github = "https://github.com/paprika0741"
+linkedin = "https://www.linkedin.com/in/bei-ouyang-3a2787345/"
 
 [features]
 # Show a like button on the about page
-enable_likes = true
+enable_likes = false
 
 # Display all subpages on a single page
 enable_one_page_mode = false
@@ -50,17 +49,23 @@ type = "page"
 target = "teaching"
 href = "/teaching"
 
-[[navigation]]
-title = "Awards"
-type = "page"
-target = "awards"
-href = "/awards"
+# [[navigation]]
+# title = "Awards"
+# type = "page"
+# target = "awards"
+# href = "/awards"
+
+# [[navigation]]
+# title = "Services"
+# type = "page"
+# target = "services"
+# href = "/services"
 
 [[navigation]]
-title = "Services"
+title = "Talks"
 type = "page"
-target = "services"
-href = "/services"
+target = "talks"
+href = "/talks"
 
 [[navigation]]
 title = "CV"
