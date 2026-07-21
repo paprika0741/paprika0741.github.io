@@ -12,7 +12,7 @@ avatar = "/avatar.png"
 [social]
 # Contact information (leave blank or delete to hide)
 
-email = "ouyb9@mail2.sysu.edu.cn"
+email = "bei.ouyang@utexas.edu"
 location = "Austin, TX, USA"
 location_url = "https://www.google.com/maps/place/The+University+of+Texas+at+Austin/@30.2850284,-97.7335226,14z/data=!3m1!4b1!4m6!3m5!1s0x8644b59b2584cfb7:0x8131ee4f174a21de!8m2!3d30.2850284!4d-97.7335226!16zL20vMDd3MHY?entry=ttu&g_ep=EgoyMDI2MDIwNC4wIKXMDSoASAFQAw%3D%3D"
 location_details = [
@@ -72,3 +72,11 @@ title = "CV"
 type = "page"
 target = "cv"
 href = "/cv"
+
+[[navigation]]
+title = "Moments"
+type = "page"
+target = "moments"
+href = "/moments"
+
+

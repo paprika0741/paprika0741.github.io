@@ -1,7 +1,7 @@
 ## Education
 
 **The University of Texas at Austin**, PhD in Computer Science, *2026 - Present*
-- Research focus: Efficiency ML system
+- Research focus: Efficienct ML system
 - Supervisor: [Prof. Aditya Akella](https://www.cs.utexas.edu/~akella/) and [Prof. Zhangyang (Atlas) Wang](https://www.vita-group.space/pi)
 
 **Sun Yat-Sen University**, M.S.in Computer Science and Technology, *2023 - 2026*
@@ -19,3 +19,8 @@
 - First-Prize Graduate Scholarship, Sun Yat-sen University (Top 5%) — *2023, 2024, 2025*
 - Second-Prize Undergraduate Scholarship, Sun Yat-sen University (Top 10%) — *2021, 2022*
 - First-Prize Undergraduate Scholarship, Sun Yat-sen University (Top 5%) — *2020*
+
+## Teaching experience
+- Digital Circuits and Logical Design, Sun Yat-Sen University, Spring 2024
+
+ 
