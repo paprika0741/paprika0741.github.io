@@ -6,17 +6,21 @@
   shorttitle = {UniCache},
   publisher={ACM New York, NY, USA},
   keywords = {LLM Serving, Prefix Caching, Eviction Policy},
+  doi = {10.1145/3805652},
   pdfUrl={UniCache_SIGMETRICS_26.pdf},
   selected={true},
-  abstract={xxxx}
+  abstract={Prefix caching is a key performance optimization in Large Language Model (LLM) serving systems, enabling reuse of attention Key-Value (KV) states across requests with shared prompt prefixes. However, the size of GPU memory limits cache capacity, making the eviction policy a critical factor in overall system performance. Existing systems primarily rely on simple heuristics, such as LRU, and apply the same policy across task categories, implicitly assuming homogeneous workloads. In practice, however, modern LLMs serve heterogeneous workloads that mix multi-turn conversational traffic with diverse single-turn API requests, leading to fundamentally different prefix reuse patterns. In this work, we first design a trace-driven prefix cache simulator built on vLLM to systematically characterize prefix reuse across representative workloads. Our analysis reveals two dominant reuse patterns—session reuse and structural reuse—that vary significantly across task types. Motivated by these observations, we propose UniCache, a unified eviction policy that jointly captures both reuse patterns and dynamically balances cache allocation across tasks. When implemented in vLLM, UniCache achieves substantial improvements under heterogeneous workloads, improving prefix cache hit rates by up to 17.32% and reducing inference latency by up to 3.63× compared to existing policies.}
 }
 @inproceedings{ye2025venus,
   title={Venus: An Efficient Edge Memory-and-Retrieval System for VLM-based Online Video Understanding},
   shorttitle ={Venus},
   author={Ye, Shengyuan# and Ouyang, Bei# and Qian, Tianyi and Zeng, Liekang and Yuan, Mu and Chu, Xiaowen and Hong, Weijie and Chen, Xu},
   booktitle={IEEE INFOCOM 2026-IEEE Conference on Computer Communications (INFOCOM)},
-  year={2026}
-  }
+  year={2026},
+  doi = {10.1109/INFOCOM59046.2026.11571630},
+  pdfUrl={2026_INFOCOM_Venu.pdf},
+  abstract={Vision-language models (VLMs) have demonstrated impressive multimodal comprehension capabilities and are being deployed in an increasing number of online video understanding applications. While recent efforts extensively explore advancing VLMs' reasoning power in these cases, deployment constraints are overlooked, leading to overwhelming system overhead in real-world deployments. To address that, we propose Venus, an on-device memory-and-retrieval system for efficient online video understanding. Venus proposes an edge–cloud disaggregated architecture that sinks memory construction and keyframe retrieval from cloud to edge, operating in two stages. In the ingestion stage, Venus continuously processes streaming edge videos via scene segmentation and clustering, where the selected keyframes are embedded with a multimodal embedding model to build a hierarchical memory for efficient storage and retrieval. In the querying stage, Venus indexes incoming queries from memory, and employs a threshold-based progressive sampling algorithm for keyframe selection that enhances diversity and adaptively balances system cost and reasoning accuracy. Our extensive evaluation shows that Venus achieves a 15×–131× speedup in total response latency compared to state-of-the-art methods, enabling real-time responses within seconds while maintaining comparable or even superior reasoning accuracy.}
+}
 @inproceedings{ye2025jupiter,
  selected = {true},
   title={Jupiter: Fast and resource-efficient collaborative inference of generative llms on edge devices},
