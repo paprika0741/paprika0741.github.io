@@ -130,7 +130,7 @@
 
 /* Dark mode styles */
 .dark {
-  --background: #0f172a;
+  --background: #0b1020;
   --foreground: #f8fafc;
 
   /* Adjust colors for dark mode */
@@ -168,6 +168,12 @@ body {
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Dark mode: midnight gradient background */
+.dark body {
+  background: linear-gradient(160deg, #0b1020 0%, #16213e 100%) fixed;
+  min-height: 100vh;
 }
 
 /* Typography utilities */
@@ -235,7 +241,7 @@ body {
 }
 
 .dark .card-bg {
-  background-color: #1e293b;
+  background-color: #1a2540;
   /* Soften card borders in dark mode only */
   border-color: rgba(148, 163, 184, 0.24);
 }
