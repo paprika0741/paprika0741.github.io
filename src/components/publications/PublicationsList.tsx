@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
 import {
@@ -28,6 +28,31 @@ export default function PublicationsList({ config, publications, embedded = fals
     const [showFilters, setShowFilters] = useState(false);
     const [expandedBibtexId, setExpandedBibtexId] = useState<string | null>(null);
     const [expandedAbstractId, setExpandedAbstractId] = useState<string | null>(null);
+    const [highlightedId, setHighlightedId] = useState<string | null>(null);
+
+    // Scroll to and briefly highlight the publication referenced by the URL hash (e.g. #pub-xxx)
+    useEffect(() => {
+        const handleHash = () => {
+            const hash = decodeURIComponent(window.location.hash.slice(1));
+            if (!hash.startsWith('pub-')) return;
+            const pubId = hash.slice(4);
+            if (!publications.some(p => p.id === pubId)) return;
+            // Make sure the target is not hidden by filters
+            setSearchQuery('');
+            setSelectedYear('all');
+            setSelectedType('all');
+            setHighlightedId(pubId);
+            requestAnimationFrame(() => {
+                setTimeout(() => {
+                    document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 100);
+            });
+            setTimeout(() => setHighlightedId(current => (current === pubId ? null : current)), 2500);
+        };
+        handleHash();
+        window.addEventListener('hashchange', handleHash);
+        return () => window.removeEventListener('hashchange', handleHash);
+    }, [publications]);
 
     // Extract unique years and types for filters
     const years = useMemo(() => {
@@ -194,10 +219,16 @@ export default function PublicationsList({ config, publications, embedded = fals
                     filteredPublications.map((pub, index) => (
                         <motion.div
                             key={pub.id}
+                            id={`pub-${pub.id}`}
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.4, delay: 0.1 * index }}
-                            className="bg-white dark:bg-neutral-900 p-6 rounded-xl shadow-sm border border-neutral-200 dark:border-neutral-800 hover:shadow-md transition-all duration-200"
+                            className={cn(
+                                "scroll-mt-24 bg-white dark:bg-neutral-900 p-6 rounded-xl shadow-sm border hover:shadow-md transition-all duration-500",
+                                highlightedId === pub.id
+                                    ? "border-accent ring-2 ring-accent/50"
+                                    : "border-neutral-200 dark:border-neutral-800"
+                            )}
                         >
                             <div className="flex flex-col md:flex-row gap-6">
                                 {pub.preview && (

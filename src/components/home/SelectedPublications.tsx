@@ -34,14 +34,20 @@ export default function SelectedPublications({ publications, title = 'Selected P
             </div>
             <div className="space-y-4">
                 {publications.map((pub, index) => (
-                    <motion.div
+                    <Link
                         key={pub.id}
+                        href={`${enableOnePageMode ? '/' : '/publications'}#pub-${pub.id}`}
+                        prefetch={true}
+                        className="block rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                        title="View in Publications"
+                    >
+                    <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.4, delay: 0.1 * index }}
-                        className="bg-neutral-50 dark:bg-neutral-800 p-4 rounded-lg shadow-sm border border-neutral-200 dark:border-[rgba(148,163,184,0.24)] hover:shadow-lg transition-all duration-200 hover:scale-[1.02]"
+                        className="group cursor-pointer bg-neutral-50 dark:bg-neutral-800 p-4 rounded-lg shadow-sm border border-neutral-200 dark:border-[rgba(148,163,184,0.24)] hover:shadow-lg hover:border-accent/60 transition-all duration-200 hover:scale-[1.02]"
                     >
-                        <h3 className="font-semibold text-primary mb-2 leading-tight">
+                        <h3 className="font-semibold text-primary group-hover:text-accent transition-colors mb-2 leading-tight">
                             {pub.title}
                         </h3>
                         <p className="text-sm text-neutral-600 dark:text-neutral-500 mb-1">
@@ -69,6 +75,7 @@ export default function SelectedPublications({ publications, title = 'Selected P
                             </p>
                         )}
                     </motion.div>
+                    </Link>
                 ))}
             </div>
         </motion.section>
