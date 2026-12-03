@@ -3,6 +3,12 @@ title = "Awards"
 description = "Honors and awards I have received."
 
 [[items]]
+title = "Outstanding Graduate"
+subtitle = "Sun Yat-sen University"
+date = "2026"
+#content = "Description of the award."
+
+[[items]]
 title = "National Scholarship (Top 0.2%)"
 subtitle = "Ministry of Education of PRC"
 date = "2025"

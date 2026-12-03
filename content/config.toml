@@ -55,12 +55,6 @@ href = "/teaching"
 # target = "awards"
 # href = "/awards"
 
-# [[navigation]]
-# title = "Services"
-# type = "page"
-# target = "services"
-# href = "/services"
-
 [[navigation]]
 title = "Talks"
 type = "page"
